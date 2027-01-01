@@ -36,13 +36,13 @@ Over half of Marketplace Partner's growth came from January. Without January in 
 ## Dashboard
 
 ### Overview
-![Overview page](screenshots/overview.png)
+![Overview page](screenshots/overview.png.png)
 
 ### Channels
-![Channels page](screenshots/channels.png)
+![Channels page](screenshots/channels.png.png)
 
 ### Repeat customers
-![Repeat customers page](screenshots/repeat_customers.png)
+![Repeat customers page](screenshots/repeat_customers.png.png)
 
 ## Definitions
 
